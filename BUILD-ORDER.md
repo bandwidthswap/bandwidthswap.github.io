@@ -31,13 +31,13 @@ An item keeps its number when the ones before it are done; a new item takes the 
 
 ## Not build items, and they block
 
-- **The prepaid balance.** The hop requires a lock, so the hourly purchase stops when the balance cannot cover one. A deposit on the Mint, on the owner's word. *A third dollar went in on Nov 23, 2026, 23:45 CST: about a hundred windows, into Nov 28.*
+- **The prepaid balance.** The hop requires a lock, so the hourly purchase stops when the balance cannot cover one. A deposit on the Mint, on the owner's word. *A third dollar went in on Nov 23, 2026, 23:45 CST: about a hundred windows, into Nov 28.* *It ran out on Nov 28, 2026, about noon CST: the window that closed then is the last the Mint settled, and `bw-neighbor` declined every receipt after it (no lock held) while all six nodes stayed up. A fourth dollar went in on Dec 11, 2026, 13:15 CST (`e199fa0c83be8031`, on the owner's word), balance $1.000357: about 85 windows at November's average, three to four days. The first lock after it went end to end at 14:00:02 CST that day: `cde30323c930b3f8`, $0.006250 (the 50 MB floor at headroom 1.25), countersigned by the Mint and held by `bw-neighbor`, whose `on_cover` offered the exit node again; the receipt for the 13:00 window was declined in the same second, having had no lock. The 14:00 window's settlement at 15:00 was not yet seen when this was written.*
 - **What the neighbor link is now.** The map, the neighbor's guide and the page's *at two houses* wait on it, and so does item 7.
 - **October's $3.65 to the neighbor**, if it is still owed, and its paid mark on the Mint.
 - **Power.** A supply or powered hub for `bw-house` that carries the board and the dongle; stronger supplies for `bw-cabin` and `bw-mint2`.
 - **The dongles' own 2.4 GHz networks.** A passphrase of their own, or off. It needs a sign-in to each dongle.
 - **Two sentences for the paper**, waiting for approval on a proof sheet.
-- **A reboot of `bw-house` and `bw-cabin`**, to see the HaLow addresses come back by themselves, and on `bw-house` the kernel's check on `eth1` with them (item 2).
+- **A reboot of `bw-house` and `bw-cabin`**, to see the HaLow addresses come back by themselves, and on `bw-house` the kernel's check on `eth1` with them (item 2). *Seen Dec 11, 2026, when the owner pulled each Pi's power in turn to label the six (all but `bw-forest`, which was labeled by elimination and never lost power): `bw-cabin`'s `halow` was up on `eth0` at its first check after the boot; on `bw-house` the dongle takes about 92 s to appear on USB, then `halow` came up on `eth1` at `10.78.0.2/24` with `rx-checksumming: off`, and 8 of 8 pings crossed the radio to `10.78.0.1` (7 to 80 ms). All five came back by themselves within two minutes. On that boot `bw-house`, `bw-mint` and `bw-cabin` read `0x50000` from `vcgencmd get_throttled` and `bw-mint2` and `bw-neighbor` `0x0`.*
 
 ## Done
 
