@@ -74,7 +74,15 @@ The owner wants the build list worked in parallel where it can be. Four rules ke
 
 ## State
 
-- **Nov 25, 2026, 14:30 CST: where the lab stands.** This bullet is the latest; where it and a later-dated one below differ, this one is right. The session that held the nodes from Nov 23 to 25 (`lab`, the `stephen` account of the `isiah` Mac) ended here with nothing half done.
+- **Dec 11, 2026, 21:00 CST: where the lab stands.** This bullet is the latest; where it and the Nov 25 one below differ, this one is right. From the `todd` account of the `isiah` Mac (clones at `~/Documents/GitHub/kit` and `~/Documents/GitHub/bandwidthswap.github.io`, a lab key and the `-ts` aliases), which changed no node's configuration and holds nothing.
+  - **All six nodes are up**, checked that afternoon and evening: the five tailnet nodes by SSH with `bwkit` active on each, `bw-forest` from `bw-mint` over the LAN (it answers on port 8710 at 0.4.0).
+  - **Paid windows stopped from Nov 28 to Dec 11.** The balance ran out on Nov 28 about noon CST; `bw-house` went on signing a receipt each hour and `bw-neighbor` declined each (*no lock held*). **A fourth dollar went in on Dec 11 at 13:15 CST** on the owner's word (`e199fa0c83be8031`); the 14:00 window was locked and held at 14:00:02 and windows have settled every hour since. At 20:50 CST: four dollars deposited, $3.066249 drawn, balance $0.919871, about 80 windows, into Dec 15. A deposit is still the owner's word and amount.
+  - **Each Pi carries a label with its name** since that afternoon. The owner pulled the power of `bw-mint2`, `bw-cabin`, `bw-neighbor`, `bw-house` and `bw-mint` in turn, a session named the one that stopped answering, and `bw-forest` was the one left. All five came back by themselves within two minutes, with `bwkit` and, where there is one, the radio carrier running.
+  - **Both HaLow ports come back by themselves after a power cut:** `bw-cabin`'s `halow` on `eth0` at once; on `bw-house` the dongle takes about 92 s to appear on USB, then `halow` on `eth1` at `10.78.0.2/24` with `rx-checksumming: off`; 8 of 8 pings crossed the radio. The LoRa board is on `bw-house`'s USB again beside the dongle.
+  - **Power.** On those boots `bw-house`, `bw-mint` and `bw-cabin` read `0x50000` from `vcgencmd get_throttled`; `bw-mint2` and `bw-neighbor` read `0x0`.
+  - **Usernames.** Every node's user is `bw` with a locked password and key-only SSH (read on the five tailnet nodes that day); a new card gets the same from `tools/card/apply-card.sh`.
+  - **Build item 3 is planned, not built:** the kit's `radio/PLAN.md`, Section 7. Pick up here, below, has what it waits on.
+- **Nov 25, 2026, 14:30 CST: where the lab stood.** Where it and a later-dated one below differ, this one is right. The session that held the nodes from Nov 23 to 25 (`lab`, the `stephen` account of the `isiah` Mac) ended here with nothing half done.
   - **The live link is healthy.** `bw-house` pays `bw-neighbor` each hour, every window locked ahead and held by the hop before it opens. November so far on the Mint: 541 windows (21 disputed), 62.18 GB, $6.2183; 189 of them covered by a lock, $2.234001 drawn.
   - **The prepaid balance is $0.752126** (three dollars deposited), about 65 windows, into the early morning of Nov 28 CST. The hop requires a lock, so when the balance cannot cover one the hop declines the receipt and withdraws its exit node. A deposit is the owner's word and amount: `bwkit deposit bw-house <usd> "<note>"` on `bw-mint`.
   - **What each node runs** (each checked byte for byte against the kit at that commit; the version string is 0.5.1 on all five):
@@ -150,7 +158,16 @@ The owner wants the build list worked in parallel where it can be. Four rules ke
 
 ## Next step
 
-### Pick up here (updated Nov 25, 2026, for the next session)
+### Pick up here (updated Dec 11, 2026, for the next session)
+
+**Dec 11, 2026, 21:00 CST: read this first. It is later than everything below it.** Both repos are clean on `main`, no item is in hand, nobody holds the nodes or `bwkit.py`, and nothing on a node is half changed. State's first bullet has the day.
+
+- **Next is still build item 3, the HaLow data plane on the bench, and its plan is written:** the kit's `radio/PLAN.md`, Section 7 (Dec 11, 2026). In short: a WireGuard `wg1` over the two HaLow addresses, a second payer process on `bw-house` (its own directory and configuration, the live link's untouched) paying `bw-cabin` for 20 MB an hour at forty past, the margin measured before it is announced, and the first window watched to settlement. Eight steps, each with its check, and how to undo it.
+- **It waits on the owner's four choices** (that plan's 7.4, each with a recommendation): who the payer is, what the house buys, prepayment from the first window, and the margin. The owner has seen the plan and had not answered when the session ended. Put the four to the owner, then claim the item in `BUILD-ORDER.md` (*holds the nodes*) and start at the plan's 7.2, step 2, which is the kit on the Mac and touches no node.
+- **What will not wait:** the balance, into Dec 15 (State). The owner's other open decisions are as the Nov 25 text below has them: the second Mint's seven, what the neighbor link is now, October's $3.65.
+- **Everything below this block is as true as it was,** except that the HaLow ports have now been seen across a reboot and the LoRa board is back on `bw-house`'s USB (item 4's *Needs first* is then only the power supply).
+
+**Nov 25, 2026, 14:30 CST, the block before this one:**
 
 **Nov 25, 2026, 14:30 CST: read this first. It is later than everything below it.** The `lab` session (Nov 23 to 25) ended here. Both repos are clean on `main`, no item is in hand, nobody holds the nodes or `bwkit.py`, and nothing on a node is half changed. State's first bullet has what each node runs and the figures of that hour.
 
