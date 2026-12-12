@@ -8,7 +8,7 @@ When an item is done, move it to "Done" with its date and the commit, and the ne
 
 More than one item can be in hand at once; the rules are in `CLAUDE.md`, "More than one session at a time". One line per item: the item, the session's name, the date it started, what it holds.
 
-- **Item 3, the HaLow data plane on the bench.** Session `halow` (the `todd` account of the `isiah` Mac), since Dec 11, 2026, 21:10 CST. *Holds the nodes.* It works the kit's `radio/PLAN.md`, Section 7, which the owner approved that evening with its four recommended choices; it asks the owner again before a node is changed. `bwkit.py` is free.
+- **Item 3, the HaLow data plane on the bench.** Session `halow` (the `todd` account of the `isiah` Mac), since Dec 11, 2026, 21:10 CST. *Holds the nodes.* It works the kit's `radio/PLAN.md`, Section 7, which the owner approved that evening with its four recommended choices; it asks the owner again before a node is changed. `bwkit.py` is free. **Paused on the owner's word since Dec 11, 2026, 21:30 CST, with no node changed:** steps 1 and 2 of the plan are done (kit 4bed57f) and step 3, `SSH_SUFFIX=-ts sh phase0/halow.sh tunnel`, is next. A session on another computer may take the item over by putting its own name on this line first.
 
 ## Next
 
