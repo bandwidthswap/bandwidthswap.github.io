@@ -8,13 +8,13 @@ When an item is done, move it to "Done" with its date and the commit, and the ne
 
 More than one item can be in hand at once; the rules are in `CLAUDE.md`, "More than one session at a time". One line per item: the item, the session's name, the date it started, what it holds.
 
-- **The nodes.** Nobody holds them since Nov 25, 2026, 14:30 CST: session `lab` ended with no item in hand and nothing on a node half changed (`CLAUDE.md`, *Pick up here*, has the handoff). The next session that will change a node writes its name here first and *holds the nodes*; `bwkit.py` is free.
+- **Item 3, the HaLow data plane on the bench.** Session `halow` (the `todd` account of the `isiah` Mac), since Dec 11, 2026, 21:10 CST. *Holds the nodes.* It works the kit's `radio/PLAN.md`, Section 7, which the owner approved that evening with its four recommended choices; it asks the owner again before a node is changed. `bwkit.py` is free.
 
 ## Next
 
 An item keeps its number when the ones before it are done; a new item takes the next number and is placed where its priority puts it.
 
-3. **The HaLow data plane, finished on the bench.** A tunnel over the link's two fixed addresses, `bw-house` metering it, and `bw-cabin`'s first paid window. *Who:* a session. *Done when:* a window between the house and the cabin settles on the Mint with the bytes having crossed the radio. *The plan is written* (Dec 11, 2026): the kit's `radio/PLAN.md`, Section 7, eight steps each with its check. *Needs first:* the owner's four choices at the end of that plan (its 7.4), none taken yet.
+3. **The HaLow data plane, finished on the bench.** A tunnel over the link's two fixed addresses, `bw-house` metering it, and `bw-cabin`'s first paid window. *Who:* a session. *Done when:* a window between the house and the cabin settles on the Mint with the bytes having crossed the radio. *The plan is written* (Dec 11, 2026): the kit's `radio/PLAN.md`, Section 7, eight steps each with its check. The owner approved it on Dec 11, 2026, with the four recommended choices of its 7.4.
 4. **The full unplug test.** Pull the house's uplink at five to the hour and show the window still settles by radio. This is the test that defines Phase 1. *Who:* the owner's hands, a session watching. *Needs first:* the LoRa board back on `bw-house`'s USB, on a supply that carries it and the dongle. *Done when:* the hour is settled and committed on the Mint and, once the uplink is back, the public page verifies its proof.
 5. **Range.** The HaLow link between two buildings, where it did not associate on Nov 2, and the LoRa range numbers. *Who:* the owner, for placement and antennas; a session to read the figures. *Done when:* the link holds between two buildings at a stated width, with the numbers written down.
 6. **A real forest node.** `bw-cabin` on solar and a battery at the cabin spot. *Who:* the owner; hardware. *Done when:* the node runs a week on its own power and its windows settle.
